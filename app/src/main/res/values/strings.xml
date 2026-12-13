@@ -37,6 +37,7 @@
     <string name="label_no_cycle_data_title">Ready to track your cycle</string>
     <string name="label_no_cycle_data_body">Tap \"Start Period\" for today or select any past date to log your first period. Predictions start with a 28-day cycle and 5-day period default and adapt automatically.</string>
     <string name="label_future_date_readonly">Future dates show predictions only. Tap today or a past date to log a period.</string>
+    <string name="daily_medical_disclaimer">Estimates are informational only, not medical advice or reliable contraception. Consult a qualified healthcare professional for medical or reproductive decisions.</string>
 
     <!-- Phases -->
     <string name="phase_menstrual">Menstrual</string>
@@ -83,11 +84,14 @@
     <!-- Privacy & Info Modal -->
     <string name="info_modal_title">Privacy &amp; Predictions</string>
     <string name="info_offline_title">100% Offline &amp; Private</string>
-    <string name="info_offline_body">LunaCycle stores your data exclusively in a local Room database on this device. No account, no cloud sync, no ads, and zero network tracking.</string>
+    <string name="info_offline_body">LunaCycle stores your data strictly in a local database on this device. No account, no cloud auto-backup, no ads, and zero network tracking.</string>
     <string name="info_prediction_title">How Predictions Work</string>
     <string name="info_prediction_body">New trackers begin with a 28-day cycle and 5-day period. As you log more periods, LunaCycle automatically recalculates your rolling average cycle and period lengths. Estimated ovulation is calculated as Average Cycle Length minus 14 days, with a fertile window spanning 5 days before through 1 day after ovulation.</string>
-    <string name="info_disclaimer_title">Important Notice</string>
-    <string name="info_disclaimer_body">Calendar predictions are statistical estimates based on prior cycle patterns and are not a 100% reliable form of contraception or medical diagnosis. Ovulation timing can vary from cycle to cycle.</string>
+    <string name="info_disclaimer_title">Non-Medical &amp; Contraception Notice</string>
+    <string name="info_disclaimer_body">Cycle, ovulation, fertile window, and pregnancy risk estimates are informational only. They are not medical advice, medical diagnosis, or a reliable form of contraception. Ovulation timing varies from cycle to cycle. Always consult a qualified healthcare professional for medical or reproductive decisions.</string>
+    <string name="privacy_policy_url">https://astinaam.github.io/LunaCycle/privacy-policy.html</string>
+    <string name="action_open_privacy_policy">Privacy Policy</string>
+    <string name="info_developer_footer">The Prime Project • aamtechbd@gmail.com</string>
     <string name="info_backup_title">Backup &amp; Restore</string>
     <string name="info_backup_body">Export your cycle logs as a private .json file and save it anywhere via Android\'s share sheet, or restore a previous backup file anytime.</string>
     <string name="action_backup_share">Backup &amp; Share</string>
