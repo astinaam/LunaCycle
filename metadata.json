@@ -1,0 +1,6 @@
+{
+  "name": "LunaCycle",
+  "description": "Clean, 100% offline menstrual cycle tracker with interactive calendar predictions, phase insights, pregnancy risk guidance, and local Room storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

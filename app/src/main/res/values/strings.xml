@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">LunaCycle</string>
+
+    <!-- Navigation -->
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_history">History</string>
+
+    <!-- Top Bar & Privacy -->
+    <string name="badge_offline">On-device</string>
+    <string name="cd_open_info">Privacy and prediction info</string>
+    <string name="cd_previous_month">Previous month</string>
+    <string name="cd_next_month">Next month</string>
+    <string name="action_today">Today</string>
+
+    <!-- Primary Period Actions -->
+    <string name="action_start_period">Start Period</string>
+    <string name="action_end_period">End Period</string>
+    <string name="action_edit_period">Edit Period</string>
+    <string name="action_log_period">Log Period</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+
+    <!-- Calendar Legend -->
+    <string name="legend_logged_period">Period</string>
+    <string name="legend_predicted_period">Predicted</string>
+    <string name="legend_fertile">Fertile</string>
+    <string name="legend_ovulation">Ovulation</string>
+    <string name="legend_lower_risk">Lower risk</string>
+
+    <!-- Daily Details Card -->
+    <string name="label_cycle_day">Cycle Day</string>
+    <string name="label_current_phase">Phase</string>
+    <string name="label_pregnancy_risk">Pregnancy Risk</string>
+    <string name="label_next_period">Next Period</string>
+    <string name="label_next_fertile">Fertile Window</string>
+    <string name="label_no_cycle_data_title">Ready to track your cycle</string>
+    <string name="label_no_cycle_data_body">Tap \"Start Period\" for today or select any past date to log your first period. Predictions start with a 28-day cycle and 5-day period default and adapt automatically.</string>
+    <string name="label_future_date_readonly">Future dates show predictions only. Tap today or a past date to log a period.</string>
+
+    <!-- Phases -->
+    <string name="phase_menstrual">Menstrual</string>
+    <string name="phase_follicular">Follicular</string>
+    <string name="phase_fertile_window">Fertile Window</string>
+    <string name="phase_ovulation">Ovulation</string>
+    <string name="phase_early_luteal">Early Luteal</string>
+    <string name="phase_late_luteal">Late Luteal</string>
+
+    <!-- Risk Levels -->
+    <string name="risk_lowest">Lowest</string>
+    <string name="risk_low">Low</string>
+    <string name="risk_moderate">Moderate</string>
+    <string name="risk_high">High</string>
+    <string name="risk_very_high">Very High</string>
+
+    <!-- Period Editor Sheet -->
+    <string name="sheet_log_period_title">Log Period</string>
+    <string name="sheet_edit_period_title">Edit Period</string>
+    <string name="label_start_date">Start Day</string>
+    <string name="label_end_date">End Day</string>
+    <string name="label_still_ongoing">Period is still ongoing</string>
+    <string name="label_notes_optional">Notes (optional)</string>
+    <string name="placeholder_notes">Flow intensity, cramps, or reminders…</string>
+    <string name="cd_decrease_date">Previous day</string>
+    <string name="cd_increase_date">Next day</string>
+    <string name="cd_pick_date">Choose date on calendar</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Cycle History</string>
+    <string name="history_avg_cycle">Avg Cycle</string>
+    <string name="history_avg_period">Avg Period</string>
+    <string name="history_cycles_logged">Periods Logged</string>
+    <string name="history_cycle_range">Cycle Range</string>
+    <string name="history_using_defaults">Using 28-day cycle &amp; 5-day period defaults until more cycles are logged.</string>
+    <string name="history_rolling_active">Personalized rolling average calculated from your logged history.</string>
+    <string name="history_trend_title">Cycle Length Overview</string>
+    <string name="history_logged_periods_title">Logged Periods</string>
+    <string name="history_empty_title">Your cycle story starts here</string>
+    <string name="history_empty_body">All entries stay privately on your device. Log your first period to view averages, cycle lengths, and timeline insights.</string>
+    <string name="history_ongoing_badge">Ongoing</string>
+    <string name="cd_empty_illustration">Botanical moon phase illustration</string>
+
+    <!-- Privacy & Info Modal -->
+    <string name="info_modal_title">Privacy &amp; Predictions</string>
+    <string name="info_offline_title">100% Offline &amp; Private</string>
+    <string name="info_offline_body">LunaCycle stores your data exclusively in a local Room database on this device. No account, no cloud sync, no ads, and zero network tracking.</string>
+    <string name="info_prediction_title">How Predictions Work</string>
+    <string name="info_prediction_body">New trackers begin with a 28-day cycle and 5-day period. As you log more periods, LunaCycle automatically recalculates your rolling average cycle and period lengths. Estimated ovulation is calculated as Average Cycle Length minus 14 days, with a fertile window spanning 5 days before through 1 day after ovulation.</string>
+    <string name="info_disclaimer_title">Important Notice</string>
+    <string name="info_disclaimer_body">Calendar predictions are statistical estimates based on prior cycle patterns and are not a 100% reliable form of contraception or medical diagnosis. Ovulation timing can vary from cycle to cycle.</string>
+    <string name="info_backup_title">Backup &amp; Restore</string>
+    <string name="info_backup_body">Export your cycle logs as a private .json file and save it anywhere via Android\'s share sheet, or restore a previous backup file anytime.</string>
+    <string name="action_backup_share">Backup &amp; Share</string>
+    <string name="action_restore_backup">Restore</string>
+    <string name="share_backup_chooser_title">Save or Share LunaCycle Backup</string>
+    <string name="restore_dialog_title">Restore from Backup</string>
+    <string name="restore_dialog_replace">Replace Existing</string>
+    <string name="restore_dialog_merge">Merge</string>
+    <string name="action_clear_all_data">Clear All Local Data</string>
+    <string name="confirm_clear_title">Erase all logged periods?</string>
+    <string name="confirm_clear_body">This permanently removes every period record from this device. Because LunaCycle is 100% offline, deleted logs cannot be recovered.</string>
+    <string name="action_erase_all">Erase All</string>
+</resources>
