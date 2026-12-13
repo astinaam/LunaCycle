@@ -1,5 +1,7 @@
 package com.example.ui
 
+import android.content.Intent
+import android.net.Uri
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -75,6 +77,7 @@ fun LunaCycleApp(
     val coroutineScope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
     val shareChooserTitle = stringResource(R.string.share_backup_chooser_title)
+    val privacyPolicyUrl = stringResource(R.string.privacy_policy_url)
 
     // SAF document picker for zero-permission JSON backup restore
     val restoreFileLauncher = rememberLauncherForActivityResult(
@@ -326,6 +329,14 @@ fun LunaCycleApp(
             },
             onRestoreBackup = {
                 restoreFileLauncher.launch(arrayOf("application/json", "text/plain", "*/*"))
+            },
+            onOpenPrivacyPolicy = {
+                runCatching {
+                    val intent = Intent(Intent.ACTION_VIEW, Uri.parse(privacyPolicyUrl))
+                    context.startActivity(intent)
+                }.onFailure {
+                    viewModel.showStatusMessage("Unable to open a browser for the Privacy Policy.")
+                }
             },
             onClearAllData = viewModel::clearAllLocalData,
             onDismiss = viewModel::dismissInfoModal
